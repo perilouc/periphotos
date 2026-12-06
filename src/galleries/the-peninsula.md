@@ -56,6 +56,10 @@ photos:
     alt: "A man stands in the doorway of a whitewashed building with barred windows and a bench outside"
     caption: ""
     layout: full
+  - image: /images/the-peninsula/raw0013-positive.jpg
+    alt: "Two men play backgammon at a café table by the water while a third, cigarette in mouth, watches, sailing boats moored behind them"
+    caption: ""
+    layout: centred
   - image: /images/the-peninsula/raw0026-positive.jpg
     alt: "An older man sits alone at a café window, empty chairs and tables in front"
     caption: ""
