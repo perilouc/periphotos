@@ -44,6 +44,10 @@ photos:
     alt: "Two people sit in a small boat on calm water, mountains across the gulf"
     caption: ""
     layout: pair
+  - image: /images/the-peninsula/raw0010-positive-2.jpg
+    alt: "A fisherman mends his nets on a moored boat in the evening, buoys hanging over the side and wooded hills across the water"
+    caption: ""
+    layout: full
   - image: /images/the-peninsula/raw0009-positive-2.jpg
     alt: "A small white roadside shrine set against a great face of folded rock"
     caption: ""
