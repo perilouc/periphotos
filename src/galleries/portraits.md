@@ -1,7 +1,10 @@
 ---
 title: Portraits
 order: 7
-intro: ""
+intro: |
+  A portrait is an exchange. Each of these photographs began with a conversation, sometimes brief, sometimes over a coffee, and was taken where the person was found: at their table, on their doorstep, at their work. I have tried to let the surroundings speak as much as the face.
+
+  You can view this gallery by choosing any image on this page or by advancing forwards or backwards by clicking on the arrows right or left of the image.
 meta: ""
 cover: /images/portraits/raw0005-positive.jpg
 # Each photo: image, alt (a plain description for screen readers), caption (shown under the photo),
