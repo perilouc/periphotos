@@ -36,6 +36,10 @@ photos:
     alt: "A flock of sheep grazes at the roadside while a woman stands watching, the sea and hills beyond"
     caption: ""
     layout: full
+  - image: /images/the-peninsula/Peninsula_1.jpg
+    alt: "Hens and two white geese behind a wire fence in a yard with breeze-block coops"
+    caption: ""
+    layout: full
   - image: /images/the-peninsula/raw0009-positive.jpg
     alt: "A woman and a man working among olive trees on a slope above the sea"
     caption: ""
@@ -48,18 +52,26 @@ photos:
     alt: "A fisherman mends his nets on a moored boat in the evening, buoys hanging over the side and wooded hills across the water"
     caption: ""
     layout: full
-  - image: /images/the-peninsula/raw0009-positive-2.jpg
-    alt: "A small white roadside shrine set against a great face of folded rock"
+  - image: /images/the-peninsula/Peninsula_2.jpg
+    alt: "Two fishermen at work on the deck of a boat at night under working lights"
     caption: ""
     layout: centred
   - image: /images/the-peninsula/Lafkos-31.jpg
     alt: "A man stands in the doorway of a whitewashed building with barred windows and a bench outside"
     caption: ""
     layout: full
+  - image: /images/the-peninsula/raw0009-positive-2.jpg
+    alt: "A small white roadside shrine set against a great face of folded rock"
+    caption: ""
+    layout: centred
   - image: /images/the-peninsula/raw0013-positive.jpg
     alt: "Two men play backgammon at a café table by the water while a third, cigarette in mouth, watches, sailing boats moored behind them"
     caption: ""
-    layout: centred
+    layout: pair
+  - image: /images/the-peninsula/Peninsula_3.jpg
+    alt: "A boy on a waterfront bench looks back past a bicycle, another boy beside him, a ferry moored across the water"
+    caption: ""
+    layout: pair
   - image: /images/the-peninsula/raw0026-positive.jpg
     alt: "An older man sits alone at a café window, empty chairs and tables in front"
     caption: ""
