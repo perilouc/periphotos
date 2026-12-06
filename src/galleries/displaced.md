@@ -54,8 +54,8 @@ photos:
     alt: "Two boys with arms around each other smile at a table in a room lined with books"
     caption: ""
     layout: pair
-  - image: /images/displaced/Athens-5.jpg
-    alt: "A girl walks past a wall decorated with a child's drawing of figures holding hands"
+  - image: /images/displaced/Displaced_1.jpg
+    alt: "Three young girls sit together looking at a picture book in front of a plastic sheet"
     caption: ""
     layout: pair
   - image: /images/displaced/Workshop-376.jpg
@@ -70,6 +70,10 @@ photos:
     alt: "A boy seen in silhouette, hands behind his head, in a bright courtyard"
     caption: ""
     layout: pair
+  - image: /images/displaced/Displaced_2.jpg
+    alt: "A woman in a patterned headscarf holds a banner at a demonstration, a hunger strike banner behind her"
+    caption: ""
+    layout: full
   - image: /images/displaced/Workshop-356.jpg
     alt: "Children gather on a blanket beside a wall covered in painted graffiti"
     caption: ""
@@ -82,10 +86,14 @@ photos:
     alt: "Children play in the hard shadows beside a row of container homes"
     caption: ""
     layout: full
+  - image: /images/displaced/Athens-5.jpg
+    alt: "A girl walks past a wall decorated with a child's drawing of figures holding hands"
+    caption: ""
+    layout: pair
   - image: /images/displaced/Workshop-496.jpg
     alt: "Two young children look at the camera in front of a stone wall"
     caption: ""
-    layout: full
+    layout: pair
   - image: /images/displaced/Workshop-601-Edit.jpg
     alt: "A girl stands laughing in a doorway, a hand on her head, a white curtain behind her"
     caption: ""
