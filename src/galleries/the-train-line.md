@@ -150,14 +150,10 @@ photos:
     alt: "A cylindrical water tower on a stone base among pine trees"
     caption: ""
     layout: pair
-  - image: /images/the-train-line/raw0009-positive-2.jpg
-    alt: "A water tower rising above a small brick building with a wooden door"
-    caption: ""
-    layout: pair
   - image: /images/the-train-line/raw0005-positive-2.jpg
     alt: "A man stands in tall grass beside a white memorial cross"
     caption: ""
-    layout: centred
+    layout: pair
   - image: /images/the-train-line/R0004667.jpg
     alt: "An old stove standing alone in a grassy field under a cloudy sky"
     caption: ""
