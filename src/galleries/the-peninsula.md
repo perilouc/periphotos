@@ -8,6 +8,60 @@ intro: |
 
   You can view this gallery by choosing any image on this page or by advancing forwards or backwards by clicking on the arrows right or left of the image.
 meta: "Pelion, Greece"
-cover: ""
-photos: []
+cover: /images/the-peninsula/raw0008.jpg
+# Each photo: image, alt (a plain description for screen readers), caption (shown under the photo),
+# layout: full (full width) | pair (two consecutive "pair" photos sit side by side) | centred | narrow (a single upright photo)
+photos:
+  - image: /images/the-peninsula/raw0008.jpg
+    alt: "A jagged rock rising from a calm sea that stretches to a hazy horizon"
+    caption: ""
+    layout: centred
+  - image: /images/the-peninsula/3.jpg
+    alt: "An upturned wooden boat on a rocky shore, waves breaking around dark rocks beyond"
+    caption: ""
+    layout: pair
+  - image: /images/the-peninsula/0012.jpg
+    alt: "A single round-crowned tree standing in a grassy field under a pale sky"
+    caption: ""
+    layout: pair
+  - image: /images/the-peninsula/010.jpg
+    alt: "A bearded man in a knitted cap holds a bowl on the quayside, a harbour village behind him"
+    caption: ""
+    layout: full
+  - image: /images/the-peninsula/Lafkos-25.jpg
+    alt: "A man carrying a large sack on his back walks up a winding road below a hillside village"
+    caption: ""
+    layout: narrow
+  - image: /images/the-peninsula/raw0015-positive.jpg
+    alt: "A flock of sheep grazes at the roadside while a woman stands watching, the sea and hills beyond"
+    caption: ""
+    layout: full
+  - image: /images/the-peninsula/raw0009-positive.jpg
+    alt: "A woman and a man working among olive trees on a slope above the sea"
+    caption: ""
+    layout: pair
+  - image: /images/the-peninsula/raw0010-positive.jpg
+    alt: "Two people sit in a small boat on calm water, mountains across the gulf"
+    caption: ""
+    layout: pair
+  - image: /images/the-peninsula/raw0009-positive-2.jpg
+    alt: "A small white roadside shrine set against a great face of folded rock"
+    caption: ""
+    layout: centred
+  - image: /images/the-peninsula/Lafkos-31.jpg
+    alt: "A man stands in the doorway of a whitewashed building with barred windows and a bench outside"
+    caption: ""
+    layout: full
+  - image: /images/the-peninsula/raw0026-positive.jpg
+    alt: "An older man sits alone at a café window, empty chairs and tables in front"
+    caption: ""
+    layout: pair
+  - image: /images/the-peninsula/untitled-0022.jpg
+    alt: "A man in an apron cleans fish at the water's edge, a bucket beside him"
+    caption: ""
+    layout: pair
+  - image: /images/the-peninsula/raw0008-positive.jpg
+    alt: "A bare, twisted tree emerging from thick fog"
+    caption: ""
+    layout: centred
 ---
