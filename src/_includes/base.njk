@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css">
+<link rel="home" href="/">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -18,6 +19,7 @@
     <span class="brand-tag">{{ site.tagline }}</span>
   </a>
   <nav aria-label="Main" class="main-nav">
+    <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
     <a href="/#work"{% if section == "work" %} aria-current="page"{% endif %}>Work</a>
     <a href="/journal/"{% if section == "journal" %} aria-current="page"{% endif %}>Journal</a>
     <a href="/about/"{% if section == "about" %} aria-current="page"{% endif %}>About</a>

@@ -9,6 +9,8 @@
     return { src: img.currentSrc || img.src, alt: img.alt, caption: cap ? cap.textContent : "" };
   });
 
+  const homeLink = document.querySelector('link[rel="home"]');
+  const homeHref = homeLink ? homeLink.href : "/";
   const box = document.createElement("div");
   box.className = "lightbox";
   box.hidden = true;
@@ -16,7 +18,7 @@
   box.setAttribute("aria-modal", "true");
   box.setAttribute("aria-label", "Photograph viewer");
   box.innerHTML =
-    '<div class="lb-bar"><span class="lb-count"></span><button type="button" class="lb-close">Close</button></div>' +
+    '<div class="lb-bar"><span class="lb-count"></span><span class="lb-actions"><a class="lb-home" href="' + homeHref + '">Home</a><button type="button" class="lb-close">Close</button></span></div>' +
     '<div class="lb-stage">' +
     '<button type="button" class="lb-prev" aria-label="Previous photograph"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 5l-7 7 7 7"/></svg></button>' +
     '<img alt="">' +
