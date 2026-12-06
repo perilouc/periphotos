@@ -11,6 +11,7 @@ permalink: /journal/
   </div>
 </section>
 <section class="wrap block">
+  {% if not collections.journal.length %}<p class="muted">New entries coming soon.</p>{% endif %}
   {% for post in collections.journal %}
   <a class="entry" href="{{ post.url }}">
     <span class="muted">{{ post.date | monthYear }}{% if post.data.place %} · {{ post.data.place }}{% endif %}</span>

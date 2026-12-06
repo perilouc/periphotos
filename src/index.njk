@@ -30,6 +30,7 @@ layout: base.njk
   </div>
 </section>
 
+{% if collections.journal.length %}
 <section class="wrap block">
   <div class="block-head">
     <h2>Journal</h2>
@@ -42,3 +43,4 @@ layout: base.njk
   </a>
   {% endfor %}
 </section>
+{% endif %}
