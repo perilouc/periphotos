@@ -66,6 +66,10 @@ photos:
     alt: "A smiling man in a cap and work jacket sits in dappled shade, tables and trees behind him"
     caption: ""
     layout: pair
+  - image: /images/portraits/Day-3-217-Edit.jpg
+    alt: "A man with a moustache, glasses hanging at his chest, rests his hands on two old pressing machines in his workshop"
+    caption: ""
+    layout: full
   - image: /images/portraits/raw0020-positive.jpg
     alt: "A young man sits working a long curved piece of wood across his knees"
     caption: ""
