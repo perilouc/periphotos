@@ -46,6 +46,10 @@ photos:
     alt: "A man in glasses and a striped jumper looks down at a tablet at a café table"
     caption: ""
     layout: pair
+  - image: /images/portraits/Portrait_1.jpg
+    alt: "A smiling old man in a woollen cap and checked jacket, a rifle slung over his shoulder, in front of dense brush"
+    caption: ""
+    layout: full
   - image: /images/portraits/raw0002-positive.jpg
     alt: "An elderly man in glasses and a tweed jacket reads a newspaper at an outdoor table"
     caption: ""
@@ -58,6 +62,10 @@ photos:
     alt: "An elderly man sits at a café table beneath framed pictures and a television"
     caption: ""
     layout: full
+  - image: /images/portraits/Portrait_2.jpg
+    alt: "A man with long grey hair and a full beard speaks towards the camera under trees and a street lamp"
+    caption: ""
+    layout: centred
   - image: /images/portraits/Pelion-191-Edit.jpg
     alt: "A grey-haired man sits at a checked tablecloth in a village café, a coffee cup in front of him"
     caption: ""
