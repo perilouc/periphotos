@@ -1,8 +1,11 @@
 ---
 title: Travels in India
 order: 1
-intro: "[Two or three sentences introducing the project — where, when, and what drew you to it.]"
-meta: ""
+intro: |
+  A series of photographs from my visits to India.
+
+  You can view this gallery by choosing any image on this page or by advancing forwards or backwards by clicking on the arrows right or left of the image.
+meta: "India"
 cover: /images/travels-in-india/boatman.jpg
 # Each photo: image, alt (a plain description for screen readers), caption (shown under the photo),
 # layout: full (full width) | pair (two consecutive "pair" photos sit side by side) | centred | narrow (a single upright photo)
