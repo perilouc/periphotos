@@ -1,6 +1,6 @@
 ---
 title: The camp
-order: 7
+order: 5
 intro: ""
 meta: ""
 cover: ""

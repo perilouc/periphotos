@@ -1,6 +1,6 @@
 ---
 title: Travels in India
-order: 5
+order: 1
 intro: "[Two or three sentences introducing the project — where, when, and what drew you to it.]"
 meta: ""
 cover: /images/travels-in-india/boatman.jpg

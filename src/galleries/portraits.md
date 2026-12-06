@@ -1,6 +1,6 @@
 ---
 title: Portraits
-order: 8
+order: 7
 intro: ""
 meta: ""
 cover: ""
