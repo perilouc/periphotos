@@ -1,8 +1,11 @@
 ---
 title: The aftermath
 order: 3
-intro: "[Two or three sentences introducing the project — where, when, and what drew you to it.]"
-meta: ""
+intro: |
+  In early September 2023 a relentless storm pounded the peninsula of South Pelion, Greece. The result was devastating, affecting individuals, homes, roads, energy and water supplies. Land from the mountainous area subsided with some houses being destroyed while almost all of the remaining being overwhelmed by piling mud. Bridges were destroyed, cars were pushed into the sea, roads became inaccessible, visitors were stranded, animals were drowned and businesses needed re-building. This gallery shows some scenes immediately after the storm and beyond when the process of cleaning up began.
+
+  You can view this gallery by choosing any image on this page or by advancing forwards or backwards by clicking on the arrows right or left of the image.
+meta: "South Pelion, Greece · September 2023"
 cover: /images/the-aftermath/raw0012-positive.jpg
 # Each photo: image, alt (a plain description for screen readers), caption (shown under the photo),
 # layout: full (full width) | pair (two consecutive "pair" photos sit side by side) | centred | narrow (a single upright photo)
@@ -55,14 +58,10 @@ photos:
     alt: A three-storey house sunk and tilted at the roadside, a wrecked camper van beside it
     caption: ""
     layout: pair
-  - image: /images/the-aftermath/raw0010-positive.jpg
-    alt: The same tilted house and camper van seen from a little further along the road
-    caption: ""
-    layout: pair
   - image: /images/the-aftermath/raw0011-positive.jpg
     alt: A deep gully gouged through earth and rock, uprooted trees along its edge
     caption: ""
-    layout: centred
+    layout: pair
   - image: /images/the-aftermath/raw0025-positive.jpg
     alt: A two-storey house leaning sharply over a mound of debris, a boat wedged beneath it
     caption: ""

@@ -13,7 +13,7 @@ section: work
     <h1>{{ title }}</h1>
   </div>
   <div class="intro-text">
-    {% if intro %}<p class="lead">{{ intro }}</p>{% endif %}
+    {% if intro %}{% for para in intro | trim | paragraphs %}<p class="lead">{{ para }}</p>{% endfor %}{% endif %}
     {% if meta or photos.length %}<p class="meta">{% if meta %}{{ meta }}{% if photos.length %} · {% endif %}{% endif %}{% if photos.length %}{{ photos.length }} photographs{% endif %}</p>{% endif %}
   </div>
 </section>

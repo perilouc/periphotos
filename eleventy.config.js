@@ -34,6 +34,7 @@ export default function (eleventyConfig) {
     return rows;
   });
 
+  eleventyConfig.addFilter("paragraphs", (text = "") => String(text).split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean));
   eleventyConfig.addFilter("head", (arr = [], n) => arr.slice(0, n));
   eleventyConfig.addFilter("pad2", (n) => String(n).padStart(2, "0"));
   eleventyConfig.addFilter("longDate", (d) =>
