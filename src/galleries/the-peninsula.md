@@ -64,6 +64,10 @@ photos:
     alt: "A man in an apron cleans fish at the water's edge, a bucket beside him"
     caption: ""
     layout: pair
+  - image: /images/the-peninsula/raw0019-positive.jpg
+    alt: "A quiet bay seen from inside a dark sea cave, its jagged mouth framing the water, a wooded headland and moored boats"
+    caption: ""
+    layout: full
   - image: /images/the-peninsula/raw0008-positive.jpg
     alt: "A bare, twisted tree emerging from thick fog"
     caption: ""
