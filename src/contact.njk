@@ -1,0 +1,42 @@
+---
+layout: base.njk
+title: Contact
+section: contact
+permalink: /contact/
+---
+<section class="wrap contact-page">
+  <figure class="contact-photo">
+    <img src="/images/contact.jpg" alt="A small girl, eyes lowered in concentration, draws with a fountain pen at a table">
+    <figcaption>Just write to me....</figcaption>
+  </figure>
+  <div class="contact-side">
+    <h1>Contact</h1>
+    <div class="contact-rules">
+      {% if site.email %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
+      {% for s in site.social %}<a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap contact-form-wrap">
+  <form class="contact-form" action="https://formsubmit.co/{{ site.email }}" method="POST">
+    <input type="hidden" name="_subject" value="New message from periphotos.com">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="" data-next="contact/thanks/">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <fieldset>
+      <legend>Name</legend>
+      <div class="name-row">
+        <label><span class="lbl">First Name <span class="req">(required)</span></span><input type="text" name="First name" autocomplete="given-name" required></label>
+        <label><span class="lbl">Last Name <span class="req">(required)</span></span><input type="text" name="Last name" autocomplete="family-name" required></label>
+      </div>
+    </fieldset>
+    <label><span class="lbl">Email Address <span class="req">(required)</span></span><input type="email" name="email" autocomplete="email" required></label>
+    <label><span class="lbl">Subject <span class="req">(required)</span></span><input type="text" name="Subject" required></label>
+    <label><span class="lbl">Message <span class="req">(required)</span></span><textarea name="Message" rows="6" required></textarea></label>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+<script>
+(function(){var h=document.querySelector('link[rel="home"]');var n=document.querySelector('input[name="_next"]');if(h&&n){n.value=new URL(n.dataset.next,h.href).href;}})();
+</script>

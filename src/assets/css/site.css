@@ -120,3 +120,27 @@ h1 { margin: 0; font-family: var(--display); font-weight: 500; letter-spacing: -
 .lb-close, .lb-home { letter-spacing: .08em; text-transform: uppercase; font-size: 14px; color: #ECEAE6; }
 .lb-home { padding: 14px; }
 @media (max-width: 640px) { .lb-stage img { max-width: 100%; } .lb-prev, .lb-next { display: none; } }
+
+/* Contact page */
+.contact-page { padding-top: 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 40px; align-items: start; }
+.contact-photo { margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.contact-photo img { width: 100%; }
+.contact-photo figcaption { font-size: 15px; color: var(--muted); }
+.contact-side h1 { font-size: clamp(40px, 5vw, 64px); }
+.contact-rules { margin-top: 32px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--fg); padding: 16px 0; display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 16px; }
+.contact-rules a { padding: 6px 0; }
+.thanks { grid-template-columns: 1fr; min-height: 40vh; }
+.thanks .lead { margin-top: 28px; }
+.contact-form-wrap { padding-top: 48px; }
+.contact-form { display: flex; flex-direction: column; gap: 22px; }
+.contact-form fieldset { border: 0; margin: 0; padding: 0; }
+.contact-form legend { font-size: 15px; margin-bottom: 10px; padding: 0; }
+.name-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+.contact-form label { display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
+.contact-form .req { color: var(--muted); font-size: 14px; }
+.contact-form input, .contact-form textarea { font: inherit; font-size: 16px; color: var(--fg); background: #1A1A1A; border: 1px solid #5A5A5A; padding: 12px 14px; border-radius: 0; width: 100%; box-sizing: border-box; }
+.contact-form textarea { resize: vertical; min-height: 140px; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--fg); outline-offset: 0; border-color: var(--fg); }
+.contact-form button { align-self: flex-start; font: inherit; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--bg); background: var(--fg); border: 0; border-radius: 999px; padding: 16px 34px; cursor: pointer; }
+.contact-form button:hover { opacity: .85; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
