@@ -56,6 +56,10 @@ photos:
     alt: "A weathered wooden door with a curtain hanging beside it under a small iron canopy"
     caption: ""
     layout: narrow
+  - image: /images/la-serenissima/Venice.jpg
+    alt: "Seen through a café window, an elderly woman in a wide-brimmed hat and pearl earring reads a newspaper, a figure crossing the square outside"
+    caption: ""
+    layout: full
   - image: /images/la-serenissima/raw0020-positive-2.jpg
     alt: "An older man in a hat and a younger man pause on a bridge above a canal"
     caption: ""
@@ -104,10 +108,14 @@ photos:
     alt: "People talk and drink at a crowded bar beneath a board of cocktail names"
     caption: ""
     layout: pair
+  - image: /images/la-serenissima/untitled-0081.jpg
+    alt: "A canal-side street at night in thick fog, wet paving stones lit by lamps fading into the distance beside a bridge"
+    caption: ""
+    layout: pair
   - image: /images/la-serenissima/2026-02-f-11.jpg
     alt: "Figures walk through a foggy square at night towards a small lit kiosk"
     caption: ""
-    layout: full
+    layout: pair
   - image: /images/la-serenissima/2026-02-f-07.jpg
     alt: "Blurred figures hurry along a dark street at night, streaks of light above them"
     caption: ""
