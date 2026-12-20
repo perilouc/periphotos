@@ -25,7 +25,11 @@ photos:
   - image: /images/displaced/Day-3-468.jpg
     alt: "A child rides a small bicycle down a narrow lane between rows of prefabricated container homes"
     caption: ""
-    layout: full
+    layout: pair
+  - image: /images/displaced/Palestine.jpg
+    alt: "A small boy with his hands behind his back stands in a narrow lane of graffitied walls and puddles, another child playing further down"
+    caption: ""
+    layout: pair
   - image: /images/displaced/Day-3-414.jpg
     alt: "A mattress, a crate and a lantern on the bare ground beside a tent"
     caption: ""
@@ -46,6 +50,10 @@ photos:
     alt: "Two girls holding schoolbooks look towards the camera from a doorway"
     caption: ""
     layout: pair
+  - image: /images/displaced/Palestine-306-Edit.jpg
+    alt: "Three young girls with shoulder bags in a lane between concrete houses, the nearest looking back at the camera"
+    caption: ""
+    layout: narrow
   - image: /images/displaced/Day-3-397-Edit.jpg
     alt: "A small boy runs across a patch of grass in front of a container home"
     caption: ""
