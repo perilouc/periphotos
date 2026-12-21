@@ -6,7 +6,7 @@ intro: |
 
   You can view this gallery by choosing any image on this page or by advancing forwards or backwards by clicking on the arrows right or left of the image.
 meta: ""
-cover: /images/portraits/raw0005-positive.jpg
+cover: /images/portraits/Athens-57-2-Edit.jpg
 # Each photo: image, alt (a plain description for screen readers), caption (shown under the photo),
 # layout: full (full width) | pair (two consecutive "pair" photos sit side by side) | centred | narrow (a single upright photo)
 photos:
