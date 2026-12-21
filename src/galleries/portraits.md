@@ -14,6 +14,10 @@ photos:
     alt: "A man in a padded jacket sits on a chair outside a stone doorway, a shaggy dog at his feet"
     caption: ""
     layout: centred
+  - image: /images/portraits/Athens-57-2-Edit.jpg
+    alt: "A woman with long dark hair falling across her face looks at the camera in hard sunlight, an old record player on a stall behind her"
+    caption: ""
+    layout: full
   - image: /images/portraits/0033.jpg
     alt: "A man with a moustache and long hair smiles, looking off to one side"
     caption: ""
