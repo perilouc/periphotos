@@ -10,14 +10,14 @@ cover: /images/portraits/raw0005-positive.jpg
 # Each photo: image, alt (a plain description for screen readers), caption (shown under the photo),
 # layout: full (full width) | pair (two consecutive "pair" photos sit side by side) | centred | narrow (a single upright photo)
 photos:
-  - image: /images/portraits/raw0005-positive.jpg
-    alt: "A man in a padded jacket sits on a chair outside a stone doorway, a shaggy dog at his feet"
-    caption: ""
-    layout: centred
   - image: /images/portraits/Athens-57-2-Edit.jpg
     alt: "A woman with long dark hair falling across her face looks at the camera in hard sunlight, an old record player on a stall behind her"
     caption: ""
     layout: full
+  - image: /images/portraits/raw0005-positive.jpg
+    alt: "A man in a padded jacket sits on a chair outside a stone doorway, a shaggy dog at his feet"
+    caption: ""
+    layout: centred
   - image: /images/portraits/0033.jpg
     alt: "A man with a moustache and long hair smiles, looking off to one side"
     caption: ""
