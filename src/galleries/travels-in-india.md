@@ -74,6 +74,10 @@ photos:
     alt: "An old man sits cross-legged on a plastic chair against a white wall, seen past metal racks in the foreground"
     caption: ""
     layout: pair
+  - image: /images/travels-in-india/untitled__14-11-15_23-57-02_0001.jpg
+    alt: "Four barefoot children stand together on a busy square, smiling at the camera, a man resting on a fruit cart behind them"
+    caption: ""
+    layout: full
   - image: /images/travels-in-india/girl-with-pots.jpg
     alt: A girl sits by a stall of small clay pots and stacked leaf plates, looking at the camera, a busy street behind her
     caption: ""
