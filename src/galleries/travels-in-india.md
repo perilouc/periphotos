@@ -22,6 +22,10 @@ photos:
     alt: An elderly bearded man in white holding a bamboo staff and a metal can, lit by a diagonal shaft of light
     caption: ""
     layout: pair
+  - image: /images/travels-in-india/untitled-0298.jpg
+    alt: "A grey-bearded man sits in front of slates chalked with words in Hindi and English"
+    caption: ""
+    layout: full
   - image: /images/travels-in-india/temple-steps.jpg
     alt: An old man wrapped in a shawl reads on carved temple steps while a woman in a white sari walks past
     caption: ""
@@ -50,6 +54,10 @@ photos:
     alt: A man in a white turban crouches at the water's edge to wash, a boat and figures under an umbrella behind him
     caption: ""
     layout: pair
+  - image: /images/travels-in-india/untitled-0169-Edit.jpg
+    alt: "Two men in turbans ride elephants up a walled ramp towards the arched gateway of a hilltop fort"
+    caption: ""
+    layout: full
   - image: /images/travels-in-india/reading-in-mosque.jpg
     alt: A figure in silhouette sits reading a book on a stand, a shaft of sunlight across an inlaid marble floor
     caption: ""
@@ -61,9 +69,17 @@ photos:
   - image: /images/travels-in-india/street-tailor.jpg
     alt: An old tailor works at a sewing machine under an umbrella on the pavement as a cow passes and a young man crouches nearby
     caption: ""
-    layout: full
+    layout: pair
+  - image: /images/travels-in-india/untitled-0159-Edit.jpg
+    alt: "An old man sits cross-legged on a plastic chair against a white wall, seen past metal racks in the foreground"
+    caption: ""
+    layout: pair
   - image: /images/travels-in-india/girl-with-pots.jpg
     alt: A girl sits by a stall of small clay pots and stacked leaf plates, looking at the camera, a busy street behind her
     caption: ""
-    layout: narrow
+    layout: pair
+  - image: /images/travels-in-india/untitled-0075-Edit.jpg
+    alt: "An elderly shopkeeper in a cap and thick glasses sits behind a set of scales, hand raised to his chin"
+    caption: ""
+    layout: pair
 ---
