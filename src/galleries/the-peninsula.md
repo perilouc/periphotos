@@ -28,10 +28,14 @@ photos:
     alt: "A bearded man in a knitted cap holds a bowl on the quayside, a harbour village behind him"
     caption: ""
     layout: full
+  - image: /images/the-peninsula/2001-04-Mourties.jpg
+    alt: "A small roadside shrine with a cross on a stone pillar above a curving bay with rock stacks, under a sky of swirling clouds"
+    caption: ""
+    layout: pair
   - image: /images/the-peninsula/Lafkos-25.jpg
     alt: "A man carrying a large sack on his back walks up a winding road below a hillside village"
     caption: ""
-    layout: narrow
+    layout: pair
   - image: /images/the-peninsula/raw0015-positive.jpg
     alt: "A flock of sheep grazes at the roadside while a woman stands watching, the sea and hills beyond"
     caption: ""
